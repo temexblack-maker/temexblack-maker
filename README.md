@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Temesgen Wondimu 👋
 
-<!--
-**temexblack-maker/temexblack-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack & Mobile Developer in Ethiopia 🇪🇹 building **offline-first EdTech platforms**, **bilingual AI study tools**, and **low-bandwidth real-time audio apps** designed for emerging markets.
 
-Here are some ideas to get you started:
+[![Telegram](https://img.shields.io/badge/Telegram-@temex28-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/temex28)
+[![Channel](https://img.shields.io/badge/Tech_Updates-@temextech-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/temextech)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Open-Source Project: [Tinat Pro](https://github.com/temexblack-maker/tinat-pro-mobile)
+An offline-capable mobile learning companion and peer study room app built for Ethiopian Grade 9–12 and national university entrance exam (**EUEE**) students.
+
+- **Offline-First Study Workspace:** Local caching and background sync for study planners, personal notes, and spaced-repetition flashcards.
+- **Low-Bandwidth Live Study Rooms:** Real-time audio study rooms powered by **LiveKit WebRTC** with an *Open to Study* availability toggle and instant peer invites.
+- **Bilingual AI Tutor:** Curriculum-aligned explanations and study guidance in **English** and **Amharic**.
+- **Built for Entry-Level Devices:** Optimized for low-RAM Android phones and intermittent mobile data connections.
+
+---
+
+### 🛠️ Tech Stack
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![LiveKit](https://img.shields.io/badge/LiveKit_WebRTC-000000?style=for-the-badge&logo=webrtc&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+### 📌 Current Focus
+- Expanding offline EUEE past-paper banks and spaced-repetition sync in **Tinat Pro**.
+- Building lightweight, local-first software tools for Ethiopian students and developers.
