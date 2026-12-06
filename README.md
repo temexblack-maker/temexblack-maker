@@ -17,6 +17,24 @@ An offline-capable mobile learning companion and peer study room app built for E
 
 ---
 
+### 🏆 Hackathons & Team Projects
+
+---
+
+### 🏆 Hackathons & Awards
+
+- **🥈 Link HER — H.E.R. Hackathon Powered by Cheche (2nd Place Winner)** — Built and pitched **Link HER**, earning **2nd Place** in an innovation hackathon focused on creativity and practical problem-solving (Nov 2026).
+  - 🔗 [Live Deployment](https://link-here-six.vercel.app/)
+- **🚀 Shiicho Kinetic Yield Vaults — Dev3pack Global Hackathon** — Collaborated with teammate [Adel](https://github.com/adel-kd) to build and ship **Shiicho Kinetic Yield Vaults**, a mobile-first prototype integrating AI voice features and Supabase (Nov 2026).
+  - 🔗 [Live Deployment](https://shiicho.vercel.app) | [GitHub Repo](https://github.com/adel-kd/shiicho)
+
+
+
+
+
+
+
+
 ### 🛠️ Tech Stack
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
